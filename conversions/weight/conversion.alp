@@ -1,0 +1,9 @@
+fn convert(from: str, to: str, from_val: i32) -> f32 {
+    if from == "KG" && to == "G" {
+        return (from_val * 1000) as f32
+    } else if from == "G" && to == "KG" {
+        return (from_val / 1000) as f32
+    } else {
+        return -1 as f32
+    }
+}

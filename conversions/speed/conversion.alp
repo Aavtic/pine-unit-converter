@@ -1,0 +1,12 @@
+use io
+
+fn convert(unit_from: str, unit_to: str, from: i32) -> f32 {
+    if (unit_from == "KMPH") && (unit_to == "MPH") {
+        return from as f32 * 0.62
+    } else if (unit_from == "MPH") && (unit_to == "KMPH") {
+        return from as f32 / 0.62
+    } else {
+        io.println("Unknown unit from or to")
+        return -1 as f32
+    }
+}

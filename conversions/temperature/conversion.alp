@@ -1,0 +1,11 @@
+use io
+
+fn convert(from: str, to: str, from_val: i32) -> f32 {
+    if from == "F" && to == "C" {
+        return (from_val - 32) as f32 * (5 as f32/9 as f32)
+    } else if from == "C" && to == "F" {
+        return (from_val as f32 * (9 as f32/5 as f32) as f32) + 32 as f32 
+    } else {
+        return -1 as f32
+    }
+}

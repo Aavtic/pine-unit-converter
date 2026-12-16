@@ -1,0 +1,5 @@
+use io
+
+fn get_user_choice(prompt: str) -> str {
+    return io.read(prompt)
+}

@@ -1,0 +1,27 @@
+use io
+use MyPine/util/display/fmt
+
+fn app() {
+    io.println("***TEMPERATURE CONVERTER***")
+
+    let CELSIUS = "C"
+    let FAHRENHEIT = "F"
+
+    let running = true
+
+    while running {
+        let input = io.input("Enter 1 to convert Celsius to Fahrenheit, 2 to convert Fahrenheit to Celsius (1/2/q(quit)): ")
+
+        if input == "1" {
+            let celcius_value = io.inputd("Enter the value in Celsius: ")
+            let result = convert(CELSIUS, FAHRENHEIT, celcius_value)
+            fmt.print(CELSIUS, FAHRENHEIT, celcius_value, result as i32)
+        } else if input == "2" {
+            let celsius_value = io.inputd("Enter the value in Fahrenheit: ")
+            let result = convert(FAHRENHEIT, CELSIUS, celsius_value)
+            fmt.print(FAHRENHEIT, CELSIUS, celsius_value, result as i32)
+        } else {
+            running = false
+        }
+    }
+}

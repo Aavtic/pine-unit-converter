@@ -1,0 +1,12 @@
+use io
+
+fn convert(unit_from: str, unit_to: str, from: i32) -> i32 {
+    if (unit_from == "KM") && (unit_to == "MTR") {
+        return from * 1000
+    } else if (unit_from == "MTR") && (unit_to == "KM") {
+        return from / 1000
+    } else {
+        io.println("Unknown unit from or to")
+        return -1
+    }
+}

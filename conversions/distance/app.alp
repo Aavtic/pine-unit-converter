@@ -1,0 +1,27 @@
+use io
+use MyPine/util/display/fmt
+
+fn app() {
+    io.println("***DISTANCE CONVERTER***")
+
+    let KILOMETER = "KM"
+    let METER = "MTR"
+
+    let running = true
+
+    while running {
+        let input = io.input("Enter 1 to convert Kilometer to Meter, 2 to convert Meter to Kilometer (1/2/q(quit)): ")
+
+        if input == "1" {
+            let km_value = io.inputd("Enter the value in Kilometer: ")
+            let result = convert(KILOMETER, METER, km_value)
+            fmt.print(KILOMETER, METER, km_value, result)
+        } else if input == "2" {
+            let mtr_value = io.inputd("Enter the value in Meter: ")
+            let result = convert(METER, KILOMETER, mtr_value)
+            fmt.print(METER, KILOMETER, mtr_value, result)
+        } else {
+            running = false
+        }
+    }
+}

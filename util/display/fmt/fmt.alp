@@ -1,0 +1,12 @@
+use io
+
+
+fn print(from: str, to: str, from_val: i32, result: i32) {
+    io.printd(from_val)
+    io.print(from)
+    io.print(" -> ")
+    io.print(to)
+    io.print(" = ")
+    io.printd(result)
+    io.println(to)
+}

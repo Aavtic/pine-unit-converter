@@ -1,0 +1,39 @@
+use io
+
+use MyPine/conversions/distance
+use MyPine/conversions/speed
+use MyPine/conversions/temperature
+use MyPine/conversions/weight
+
+
+fn run() {
+    let distance = "D"
+    let speed = "S"
+    let temperature = "T"
+    let weight = "W"
+
+    io.println("Welcome to Unit Converter")
+    while true {
+        io.println("Available convertors: ")
+        io.println("Distance(D)")
+        io.println("Speed(S)")
+        io.println("Temperature(T)")
+        io.println("Weight(W)")
+        io.println("Quit(Q)")
+
+        let input = io.input("Enter your choice: ")
+
+        if input == distance {
+            distance.app()
+        } else if input == speed {
+            speed.app()
+        } else if input == temperature {
+            temperature.app()
+        } else if input == weight {
+            weight.app()
+        } else {
+            io.print("Unknown command: ")
+            io.println(input)
+        }
+    }
+}

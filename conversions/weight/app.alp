@@ -1,0 +1,27 @@
+use io
+use MyPine/util/display/fmt
+
+fn app() {
+    io.println("***WEIGHT CONVERTER***")
+
+    let KILOGRAM = "KG"
+    let GRAM = "G"
+
+    let running = true
+
+    while running {
+        let input = io.input("Enter 1 to convert KILOGRAM to GRAM, 2 to convert GRAM to KILOGRAM (1/2/q(quit)): ")
+
+        if input == "1" {
+            let kilo_value = io.inputd("Enter the value in KILOGRAM: ")
+            let result = convert(KILOGRAM, GRAM, kilo_value)
+            fmt.print(KILOGRAM, GRAM, kilo_value, result as i32)
+        } else if input == "2" {
+            let gram_value = io.inputd("Enter the value in GRAM: ")
+            let result = convert(GRAM, KILOGRAM, gram_value)
+            fmt.print(GRAM, KILOGRAM, gram_value, result as i32)
+        } else {
+            running = false
+        }
+    }
+}

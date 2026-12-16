@@ -1,0 +1,27 @@
+use io
+use MyPine/util/display/fmt
+
+fn app() {
+    io.println("***SPEED CONVERTER***")
+
+    let KILOMETER_PER_HOUR= "KMPH"
+    let MILES_PER_HOUR = "MPH"
+
+    let running = true
+
+    while running {
+        let input = io.input("Enter 1 to convert Kilometer per hour to Miles per hour, 2 to convert Miles per hour to Kilometer per hour (1/2/q(quit)): ")
+
+        if input == "1" {
+            let km_value = io.inputd("Enter the value in Kilometer per hour: ")
+            let result = convert(KILOMETER_PER_HOUR, MILES_PER_HOUR, km_value)
+            fmt.print(KILOMETER_PER_HOUR, MILES_PER_HOUR, km_value, result as i32)
+        } else if input == "2" {
+            let mtr_value = io.inputd("Enter the value in miles per hour: ")
+            let result = convert(MILES_PER_HOUR, KILOMETER_PER_HOUR, mtr_value)
+            fmt.print(MILES_PER_HOUR, KILOMETER_PER_HOUR, mtr_value, result as i32)
+        } else {
+            running = false
+        }
+    }
+}

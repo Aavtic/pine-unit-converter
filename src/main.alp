@@ -1,0 +1,7 @@
+use io
+
+use MyPine/app
+
+fn main() {
+    app.run()
+}
